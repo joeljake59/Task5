@@ -1,2 +1,2 @@
 # Task5
-EDA
+EDA of the titanic dataset
